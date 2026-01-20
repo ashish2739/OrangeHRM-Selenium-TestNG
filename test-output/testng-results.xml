@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[onTestStart]]>
+    </line>
+    <line>
+      <![CDATA[AddJobTitile: is onTestStart]]>
+    </line>
+    <line>
+      <![CDATA[Job Title is Added]]>
+    </line>
+    <line>
+      <![CDATA[AddJobTitile: onTestSuccess]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-01-20T07:51:47 IST" name="Default suite" finished-at="2026-01-20T07:52:34 IST" duration-ms="47043">
+    <groups>
+    </groups>
+    <test started-at="2026-01-20T07:51:47 IST" name="Default test" finished-at="2026-01-20T07:52:34 IST" duration-ms="47043">
+      <class name="adminModule.JobTitle">
+        <test-method is-config="true" signature="preCondition()[pri:0, instance:adminModule.JobTitle@15de0b3c]" started-at="2026-01-20T07:51:47 IST" name="preCondition" finished-at="2026-01-20T07:52:01 IST" duration-ms="14067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preCondition -->
+        <test-method is-config="true" signature="login()[pri:0, instance:adminModule.JobTitle@15de0b3c]" started-at="2026-01-20T07:52:01 IST" name="login" finished-at="2026-01-20T07:52:03 IST" duration-ms="2103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="AddJobTitile()[pri:0, instance:adminModule.JobTitle@15de0b3c]" started-at="2026-01-20T07:52:03 IST" name="AddJobTitile" finished-at="2026-01-20T07:52:30 IST" duration-ms="26902" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[AddJobTitile: is onTestStart]]>
+            </line>
+            <line>
+              <![CDATA[Job Title is Added]]>
+            </line>
+            <line>
+              <![CDATA[AddJobTitile: onTestSuccess]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- AddJobTitile -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:adminModule.JobTitle@15de0b3c]" started-at="2026-01-20T07:52:30 IST" name="logout" finished-at="2026-01-20T07:52:34 IST" duration-ms="3604" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="postCondition()[pri:0, instance:adminModule.JobTitle@15de0b3c]" started-at="2026-01-20T07:52:34 IST" name="postCondition" finished-at="2026-01-20T07:52:34 IST" duration-ms="315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postCondition -->
+      </class> <!-- adminModule.JobTitle -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
